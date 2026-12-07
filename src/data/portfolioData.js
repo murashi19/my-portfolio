@@ -32,6 +32,20 @@ export const quickFacts = [
 
 export const experience = [
   {
+    company: "Layanan XL HOME",
+    role: "Full Stack Developer (Client Project)",
+    location: "Indonesia",
+    duration: "Oct 2026 — Nov 2026",
+    description:
+      "I helped develop and maintain a customer-facing website for XL HOME internet services.",
+    points: [
+      "Contributed to responsive interfaces and website features using Nuxt 4, Vue, TypeScript, Tailwind CSS, and Nuxt UI.",
+      "Worked with Nuxt Content and Nuxt Studio, and updated the project's English and Indonesian README files to document its content collections and Cloudflare Workers setup.",
+      "Scoped a WhatsApp inquiry flow with separate GitHub issues for collecting customer details and adding a confirmed Google Maps installation pin.",
+    ],
+    tech: ["Nuxt", "Vue", "TypeScript", "Tailwind CSS", "Nuxt Content", "Nuxt Studio"],
+  },
+  {
     company: "NashTa Group",
     role: "Backend Engineer",
     location: "Depok, Indonesia",
@@ -94,6 +108,23 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    title: "Layanan XL HOME",
+    subtitle: "Client project · 2026",
+    description:
+      "A website where prospective customers can browse XL HOME internet packages, check service coverage, and contact sales on WhatsApp. I contributed to the site as part of the development team.",
+    features: [
+      "Responsive interfaces for browsing internet packages",
+      "Content management with Nuxt Content and Nuxt Studio",
+      "Bilingual documentation for the content schema and Cloudflare Workers setup",
+      "WhatsApp inquiry flow and Google Maps pin specifications",
+    ],
+    tech: ["Nuxt", "Vue", "TypeScript", "Tailwind CSS", "Nuxt Content"],
+    image: null,
+    github: null,
+    demo: "https://layananxlhome.com/",
+    featured: true,
+  },
   {
     title: "Point of Sale",
     subtitle: "Team project · 2026",
